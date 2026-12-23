@@ -13,7 +13,7 @@ Location: Los Angeles, California
 
 E-mail: `kevin` `<at>` `kevinmilner.net`
 
-*Last updated April, 2026*
+*Last updated December, 2026*
 
 ## Education
 
@@ -46,15 +46,19 @@ E-mail: `kevin` `<at>` `kevinmilner.net`
 
 <div class="pubgrp" style="font-size:75%; line-height:1.25;" markdown="1">
 
-S. Callaghan, X. Meng, P. J. Maechling, R. W. Graves, K. B. Olsen, C. I. Pinilla‐Ramos, C. A. Goulet, **K. R. Milner**, M. Su, M. P. Moschetti, A. R. Kottke, and Y. Ben‐Zion, “CyberShake Probabilistic Seismic Hazard Model for Northern California,” Bull. Seismol. Soc. Am., Aug. 2026, doi: [10.1785/0120260036](https://doi.org/10.1785/0120260036).
+S. Callaghan, X. Meng, P. J. Maechling, R. W. Graves, K. B. Olsen, C. I. Pinilla-Ramos, C. A. Goulet, **K. R. Milner**, M.-H. Su, M. P. Moschetti, A. R. Kottke, and Y. Ben-Zion, “CyberShake probabilistic seismic hazard model for northern california,” Bull. Seismol. Soc. Am., vol. 116, no. 5, pp. 2211–2231, Aug. 2026, doi: [10.1785/0120260036](https://doi.org/10.1785/0120260036).
 
-A. E. Hatem, **K. R. Milner**, R. W. Briggs, and J. A. Thompson Jobe, “Making Many Out of One: Synthetic Geologic Deformation Model Distributions for Use in USGS NSHM25‐PRVI Puerto Rico‐U.S. Virgin Island Update,” Seismol. Res. Lett., Apr. 2026, doi: [10.1785/0220250094](https://doi.org/10.1785/0220250094).
+A. E. Hatem, **K. R. Milner**, R. W. Briggs, and J. A. Thompson Jobe, “Making many out of one: Synthetic geologic deformation model distributions for use in USGS NSHM25-PRVI puerto rico-U.S. Virgin island update,” Seismol. Res. Lett., vol. 97, no. 5, pp. 3076–3089, Sep. 2026, doi: [10.1785/0220250094](https://doi.org/10.1785/0220250094).
 
-**K. R. Milner**, A. E. Hatem, R. W. Briggs, J. A. Thompson‐Jobe, A. L. Llenos, A. J. Michael, A. M. Shumway, E. H. Field, and K. L. Haynie, “The U.S. Geological Survey 2025 Puerto Rico and U.S. Virgin Islands Time‐Independent Earthquake Rupture Forecast,” Bull. Seismol. Soc. Am., Mar. 2026, doi: [10.1785/0120250040](https://doi.org/10.1785/0120250040).
+**K. R. Milner**, “Gridded seismicity implementation in NSHMs: Hazard biases, virtual faults, and improved distance corrections,” Seismol. Res. Lett., Dec. 2026, doi: [10.1785/0220260174](https://doi.org/10.1785/0220260174).
 
-M. T. Page, **K. R. Milner**, and E. H. Field, “Testing Characteristic Magnitude Distributions in Modern PSHA Models,” Bull. Seismol. Soc. Am., Aug. 2026, doi: [10.1785/0120260077](https://doi.org/10.1785/0120260077).
+**K. R. Milner**, A. E. Hatem, R. W. Briggs, J. A. Thompson-Jobe, A. L. Llenos, A. J. Michael, A. M. Shumway, E. H. Field, and K. L. Haynie, “The U.S. Geological survey 2025 puerto rico and U.S. Virgin islands time-independent earthquake rupture forecast,” Bull. Seismol. Soc. Am., vol. 116, no. 3, pp. 1321–1351, Jun. 2026, doi: [10.1785/0120250040](https://doi.org/10.1785/0120250040).
 
-J. M. Rekoske, S. Callaghan, **K. R. Milner**, D. A. May, and A. Gabriel, “Efficient Physics‐Informed Ground‐Motion Simulations with Reduced‐Order Models: CyberShake Implications and High‐Resolution Site Terms for Southern San Andreas Fault Earthquakes,” Bull. Seismol. Soc. Am., Sep. 2026, doi: [10.1785/0120260021](https://doi.org/10.1785/0120260021).
+M. T. Page, **K. R. Milner**, and E. H. Field, “Testing characteristic magnitude distributions in modern PSHA models,” Bull. Seismol. Soc. Am., Aug. 2026, doi: [10.1785/0120260077](https://doi.org/10.1785/0120260077).
+
+P. M. Powers, M. D. Petersen, A. M. Shumway, J. M. Altekruse, **K. R. Milner**, E. H. Field, M. P. Moschetti, A. L. Llenos, J. A. Herrick, N. N. Pember, K. S. Rukstales, S. Rezaeian, A. J. Makdisi, K. S. Jaiswal, and N. Luco, “Revisions to the 2023 U.S. 50-State National Seismic Hazard Model,” Earthq. Spectra, vol. 42, no. 4, p. e70126, 2026, doi: [10.1002/esp4.70126](https://doi.org/10.1002/esp4.70126).
+
+J. M. Rekoske, S. Callaghan, **K. R. Milner**, D. A. May, and A.-A. Gabriel, “Efficient physics-informed ground-motion simulations with reduced-order models: CyberShake implications and high-resolution site terms for southern san andreas fault earthquakes,” Bull. Seismol. Soc. Am., vol. 116, no. 5, pp. 2232–2251, Oct. 2026, doi: [10.1785/0120260021](https://doi.org/10.1785/0120260021).
 
 A. M. Shumway, **K. R. Milner**, P. M. Powers, M. P. Moschetti, J. M. Altekruse, J. A. Herrick, A. L. Llenos, K. B. Withers, E. H. Field, B. T. Aagaard, R. W. Briggs, A. E. Hatem, et al., “2025 U.S. Geological Survey National Seismic Hazard Model for Puerto Rico and the U.S. Virgin Islands: Overview of Model and Hazard Results,” Earthq. Spectra, vol. 42, no. 2, p. e70055, 2026, doi: [10.1002/esp4.70055](https://doi.org/10.1002/esp4.70055).
 
@@ -66,7 +70,7 @@ A. M. Shumway, **K. R. Milner**, P. M. Powers, M. P. Moschetti, J. M. Altekruse,
 
 E. H. Field, **K. R. Milner**, and K. A. Porter, “Risk implications of Poisson assumptions and declustering inferred from a fully time-dependent earthquake forecast,” Earthq. Spectra, vol. 41, no. 3, pp. 1977–1997, Aug. 2025, doi: [10.1177/87552930251340677](https://doi.org/10.1177/87552930251340677).
 
-E. H. Field, A. E. Hatem, B. E. Shaw, M. T. Page, P. M. Mai, **K. R. Milner**, A. L. Llenos, A. J. Michael, F. F. Pollitz, J. Thompson Jobe, T. Parsons, O. Zielke, et al., “A Scientific Vision and Roadmap for Earthquake Rupture Forecast Developments, A USGS Perspective,” Bull. Seismol. Soc. Am., Sep. 2025, doi: [10.1785/0120240217](https://doi.org/10.1785/0120240217).
+E. H. Field, A. E. Hatem, B. E. Shaw, M. T. Page, P. M. Mai, **K. R. Milner**, A. L. Llenos, A. J. Michael, F. F. Pollitz, J. Thompson Jobe, T. Parsons, O. Zielke, et al., “A scientific vision and roadmap for earthquake rupture forecast developments, a USGS perspective,” Bull. Seismol. Soc. Am., vol. 115, no. 6, pp. 2523–2552, Dec. 2025, doi: [10.1785/0120240217](https://doi.org/10.1785/0120240217).
 
 K. Porter, **K. Milner**, and E. Field, “Trimming the UCERF3-TD logic tree: Model order reduction for an earthquake rupture forecast considering loss exceedance,” Earthq. Spectra, vol. 41, no. 1, pp. 636–653, Feb. 2025, doi: [10.1177/87552930241280401](https://doi.org/10.1177/87552930241280401).
 
