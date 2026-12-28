@@ -54,6 +54,10 @@ A. E. Hatem, **K. R. Milner**, R. W. Briggs, and J. A. Thompson Jobe, “Making 
 
 **K. R. Milner**, A. E. Hatem, R. W. Briggs, J. A. Thompson-Jobe, A. L. Llenos, A. J. Michael, A. M. Shumway, E. H. Field, and K. L. Haynie, “The U.S. Geological survey 2025 puerto rico and U.S. Virgin islands time-independent earthquake rupture forecast,” Bull. Seismol. Soc. Am., vol. 116, no. 3, pp. 1321–1351, 2026, doi: [10.1785/0120250040](https://doi.org/10.1785/0120250040).
 
+S. E. Minson, S. Wu, S.-K. Au, E. S. Cochran, K. Yano, G. A. Parker, A. S. Baltay, **K. R. Milner**, M. T. Page, and C. E. Henze, “Earthquake hazards across the San Francisco bay area: A methodology for probabilistic seismic hazard analysis of strong shaking occurring anywhere in a region,” Geophys. J. Int., vol. 247, no. 3, 2026, doi: [10.1093/gji/ggag422](https://doi.org/10.1093/gji/ggag422).
+
+M. P. Moschetti, B. T. Aagaard, K. B. Withers, **K. Milner**, J. Altekruse, J. Herrick, P. M. Powers, S. Rezaeian, A. M. Shumway, and W. Stephenson, “Ground-motion characterization for the 2025 U.S. National seismic hazard model for Puerto Rico and the U.S. Virgin islands,” Earthq. Spectra, vol. 42, no. 2, p. e70026, 2026, doi: [10.1002/esp4.70026](https://doi.org/10.1002/esp4.70026).
+
 M. T. Page, **K. R. Milner**, and E. H. Field, “Testing characteristic magnitude distributions in modern PSHA models,” Bull. Seismol. Soc. Am., 2026, doi: [10.1785/0120260077](https://doi.org/10.1785/0120260077).
 
 P. M. Powers, M. D. Petersen, A. M. Shumway, J. M. Altekruse, **K. R. Milner**, E. H. Field, M. P. Moschetti, A. L. Llenos, J. A. Herrick, N. N. Pember, K. S. Rukstales, S. Rezaeian, A. J. Makdisi, K. S. Jaiswal, and N. Luco, “Revisions to the 2023 U.S. 50-State National Seismic Hazard Model,” Earthq. Spectra, vol. 42, no. 4, p. e70126, 2026, doi: [10.1002/esp4.70126](https://doi.org/10.1002/esp4.70126).
@@ -140,6 +144,8 @@ E. H. Field, **K. R. Milner**, and K. A. Porter, “Assessing the value of remov
 
 E. H. Field, **K. R. Milner**, and M. T. Page, “Generalizing the Inversion‐Based PSHA Source Model for an Interconnected Fault System,” Bull. Seismol. Soc. Am., vol. 111, no. 1, pp. 371–390, 2020, doi: [10.1785/0120200219](https://doi.org/10.1785/0120200219).
 
+G. Franco, R. Guidotti, E. H. Field, **K. R. Milner**, Y. J. Lee, and R. S. Stein, “An exploration of parametric earthquake risk transfer solutions that dynamically adapt to seismicity changes,” in Proceedings of the 17th World Conference in Earthquake Engineering (17WCEE), Sendai, Japan, 2020.
+
 A. J. Michael, S. K. McBride, J. L. Hardebeck, M. Barall, E. Martinez, M. T. Page, N. Van Der Elst, E. H. Field, **K. R. Milner**, and A. M. Wein, “Statistical Seismology and Communication of the USGS Operational Aftershock Forecasts for the 30 November 2018 Mw 7.1 Anchorage, Alaska, Earthquake,” Seismol. Res. Lett., vol. 91, no. 1, pp. 153–173, 2020, doi: [10.1785/0220190196](https://doi.org/10.1785/0220190196).
 
 **K. R. Milner**, E. H. Field, W. H. Savran, M. T. Page, and T. H. Jordan, “Operational Earthquake Forecasting during the 2019 Ridgecrest, California, Earthquake Sequence with the UCERF3-ETAS Model,” Seismol. Res. Lett., vol. 91, no. 3, pp. 1567–1578, 2020, doi: [10.1785/0220190294](https://doi.org/10.1785/0220190294).
@@ -181,6 +187,8 @@ E. Field, K. Porter, and **K. Milner**, “A Prototype Operational Earthquake Lo
 E. H. Field, **K. R. Milner**, J. L. Hardebeck, M. T. Page, N. Van Der Elst, T. H. Jordan, A. J. Michael, B. E. Shaw, and M. J. Werner, “A Spatiotemporal Clustering Model for the Third Uniform California Earthquake Rupture Forecast (UCERF3‐ETAS): Toward an Operational Earthquake Forecast,” Bull. Seismol. Soc. Am., vol. 107, no. 3, pp. 1049–1081, 2017, doi: [10.1785/0120160173](https://doi.org/10.1785/0120160173).
 
 E. H. Field, T. H. Jordan, M. T. Page, **K. R. Milner**, B. E. Shaw, T. E. Dawson, G. P. Biasi, T. Parsons, J. L. Hardebeck, A. J. Michael, R. J. Weldon, P. M. Powers, et al., “A Synoptic View of the Third Uniform California Earthquake Rupture Forecast (UCERF3),” Seismol. Res. Lett., vol. 88, no. 5, pp. 1259–1267, 2017, doi: [10.1785/0220170045](https://doi.org/10.1785/0220170045).
+
+M. P. Moschetti, N. Luco, A. S. Baltay, O. S. Boyd, A. D. Frankel, R. Graves, M. D. Petersen, M. Thompson, T. H. Jordan, S. Callaghan, C. Goulet, **K. Milner**, and P. Maechling, “Incorporating long-period (t\>1 s) earthquake ground motions from 3-d simulations in the u.s. National seismic hazard model,” in Proceedings of the 16th World Conference in Earthquake Engineering (16WCEE), Santiago, Chile, 2017.
 
 K. Porter, E. Field, and **K. Milner**, “Trimming a Hazard Logic Tree with a New Model-Order-Reduction Technique,” Earthq. Spectra, vol. 33, no. 3, pp. 857–874, 2017, doi: [10.1193/092616eqs158m](https://doi.org/10.1193/092616eqs158m).
 
